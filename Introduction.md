@@ -5,7 +5,7 @@
 
 # Connection rules
 You can connect only input and output pins with each other. Moreover, output pins can have multiple connections, but input pins are limited to one.
-# The wire became red. What happened?
+# The wire has become red. What happened?
 That means that there are some problems with calculating your scheme. 
 It happens either when there is a cycle:
 
