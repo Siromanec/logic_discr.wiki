@@ -90,6 +90,14 @@ There are 2 classes in our realization(ShiftLeft and ShiftRight), but they are c
 
 ## 1-bit ALU:
 The digital function that implements the micro-operations on the information stored in registers is commonly. called an Arithmetic Logic Unit (ALU). The ALU receives the information from the registers and performs a given. operation as specifies by the control.
+The output depends on Multiplexer.
+00 - Addition
+01 - Substraction
+10 - AND
+11 - NOT
+They are the two last inputs.
+Also there are carry in and carry out which are third and fourth inputs. We need them from addition and substraction. It better to write them as zero and zero as we do not have carry in and borrow in at the beginning of the operation.
+
 ![photo_2022-06-05_14-07-25](https://user-images.githubusercontent.com/92806105/172047649-cbd9558a-f547-4f73-915d-49bf9f946a9c.jpg)
 
 ## 4-bit ALU:
