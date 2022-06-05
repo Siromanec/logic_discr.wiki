@@ -6,14 +6,14 @@ We explored how we can build computer basically from scratch using only basic el
 
 ### Contributors.
 
-[SmalRat](https://github.com/SmalRat) - AdvancedBoardElements, Fundamentals, SimpleBoardElements
+[Oleksandr Shchur](https://github.com/SmalRat) - AdvancedBoardElements, Fundamentals, SimpleBoardElements
 
-[sofiiafolv](https://github.com/sofiiafolv) - AdvancedBoardElements, unittests for AdvancedBoardElements
+[Sofiia Folvarochna](https://github.com/sofiiafolv) - AdvancedBoardElements, unittests for AdvancedBoardElements
 
-[anhelina3525](https://github.com/anhelina3525) - AdvancedBoardElements
+[Anhelina Kichihina](https://github.com/anhelina3525) - AdvancedBoardElements
 
-[OlesiaOmelchuk](https://github.com/OlesiaOmelchuk) - visualization
+[Olesia Omelchuk](https://github.com/OlesiaOmelchuk) - visualization
 
-[beheni](https://github.com/beheni)- visualization
+[Anastasiia Beheni](https://github.com/beheni)- visualization
 
-[Siromanec](https://github.com/Siromanec)- Fundamentals, SimpleBoardElements, unittests for Fundamentals and SimpleBoardElements
+[Serhii Ivanov](https://github.com/Siromanec)- Fundamentals, SimpleBoardElements, unittests for Fundamentals and SimpleBoardElements
