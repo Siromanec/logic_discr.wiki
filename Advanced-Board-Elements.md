@@ -104,7 +104,8 @@ They are the two last inputs.
 
 Also there are carry in and carry out which are third and fourth inputs. We need them from addition and substraction. It better to write them as zero and zero as we do not have carry in and borrow in at the beginning of the operation.
 
-![photo_2022-06-05_14-07-25](https://user-images.githubusercontent.com/92806105/172047649-cbd9558a-f547-4f73-915d-49bf9f946a9c.jpg)
+![photo_2022-06-05_19-11-22](https://user-images.githubusercontent.com/92806105/172059933-c6bd65c7-811a-41f2-b9c0-aee32787c468.jpg)
+
 
 ## 4-bit ALU:
 
